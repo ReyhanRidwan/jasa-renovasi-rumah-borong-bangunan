@@ -1,0 +1,6 @@
+{
+  "name": "Jasa Renovasi Rumah & Borong Bangunan",
+  "description": "Aplikasi jasa renovasi rumah, bangun rumah baru, dan borongan bangunan di Tangerang Selatan dengan estimasi RAB akurat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
